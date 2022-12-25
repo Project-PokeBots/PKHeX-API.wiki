@@ -1,0 +1,1 @@
+Welcome to the PKHeX-API wiki! Maintained by 6A.
