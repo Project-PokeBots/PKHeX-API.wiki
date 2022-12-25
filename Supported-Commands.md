@@ -1,4 +1,4 @@
-# Pokemon Controller
+## Pokemon Controller
 Route: `/pokemon/{game}`
 - Commands to convert pokemon between showdown, pkx file, and QR code.
 - Commands for legality checks with reports.
