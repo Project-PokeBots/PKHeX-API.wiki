@@ -8,7 +8,7 @@
 - Gen 7b: LGPE
 - Gen 8: SWSH
 - Gen 8b: BDSP
-- Gen 8a: PLA
+- Gen 8a: LA
 - Gen 9: SV
 
 Note: Games passed that are not listed will result in BadException error.
